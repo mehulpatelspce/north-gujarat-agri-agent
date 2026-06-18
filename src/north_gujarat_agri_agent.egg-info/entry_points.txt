@@ -1,0 +1,2 @@
+[console_scripts]
+agri-agent = agri_agent.main:main

@@ -1,0 +1,63 @@
+Metadata-Version: 2.4
+Name: north-gujarat-agri-agent
+Version: 0.1.0
+Summary: Local AI assistant for agriculture advisory in North Gujarat.
+Author: Local AI
+License: MIT
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: langchain>=0.0.296
+Requires-Dist: llama-cpp-python>=0.1.65
+Requires-Dist: chromadb>=0.4.0
+Requires-Dist: fastapi>=0.111.1
+Requires-Dist: uvicorn>=0.25.0
+Requires-Dist: python-dotenv>=1.1.0
+
+# North Gujarat Agriculture AI Agent
+
+A local Python project scaffold for a North Gujarat agriculture advisory agent. It includes a lightweight knowledge base, a local prompt flow, and an optional FastAPI service.
+
+## Features
+- Local knowledge base for North Gujarat cropping, soil, irrigation, and pests.
+- Local model wrapper for `llama-cpp-python` or placeholder fallback.
+- CLI question answering.
+- FastAPI endpoint for integration.
+- Starter tests and project packaging.
+
+## Setup
+1. Create and activate a Python environment:
+
+```powershell
+python -m venv AIAgriAgent
+.\AIAgriAgent\Scripts\Activate.ps1
+```
+
+2. Install dependencies:
+
+```powershell
+pip install -r requirements.txt
+```
+
+3. Place a local LLM model file and update `MODEL_PATH` or use the `--model-path` option.
+
+## Run locally
+
+```powershell
+python -m agri_agent.main --question "What is best for cotton in North Gujarat?"
+```
+
+## Run as API
+
+```powershell
+python -m agri_agent.main --serve
+```
+
+Then visit `http://127.0.0.1:8000/docs`.
+
+## Project layout
+- `src/agri_agent/` — application package
+- `data/local_knowledge.json` — local advisory data
+- `tests/` — basic unit tests
+
+## Notes
+This scaffold is designed for local offline deployment and can be extended with actual region-specific data, more advanced retrieval, and model tuning.

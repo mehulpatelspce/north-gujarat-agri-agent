@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+AIAgriAgent/
+venv/
+models/
+db/
+*.sqlite3
+*.log
+.DS_Store

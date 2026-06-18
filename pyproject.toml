@@ -1,0 +1,22 @@
+[project]
+name = "north-gujarat-agri-agent"
+version = "0.1.0"
+description = "Local AI assistant for agriculture advisory in North Gujarat."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Local AI" }
+]
+dependencies = [
+  "langchain>=0.0.296",
+  "llama-cpp-python>=0.1.65",
+  "chromadb>=0.4.0",
+  "fastapi>=0.111.1",
+  "uvicorn>=0.25.0",
+  "python-dotenv>=1.1.0"
+]
+
+[project.scripts]
+agri-agent = "agri_agent.main:main"
+run-dashboard = "run_dashboard:main"

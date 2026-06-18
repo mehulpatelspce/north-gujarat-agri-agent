@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Cotton in North Gujarat",
+    "content": "Cotton is a major kharif crop. Use long-staple varieties with timely irrigation from canal or borewell. Fertilize with NPK recommended for clay-loam soils and avoid water stress during flowering.",
+    "tags": ["cotton", "kharif", "irrigation"]
+  },
+  {
+    "title": "Groundnut best practices",
+    "content": "Groundnut grows well in sandy loam soils. Plant in June-July after the first monsoon showers. Use Rhizobium inoculation and maintain soil moisture for pegging. Harvest in October-November.",
+    "tags": ["groundnut", "pegs", "rabi"]
+  },
+  {
+    "title": "Bajra and fodder crops",
+    "content": "Bajra and pearl millet are drought tolerant and fit the semi-arid plains. Sow in June-July and use light irrigation. Maintain good soil drainage and apply zinc where deficiency is seen.",
+    "tags": ["bajra", "fodder", "millet"]
+  },
+  {
+    "title": "Pest management",
+    "content": "Common pests include aphids, jassids, stem borer, and whiteflies. Use yellow sticky traps, neem-based sprays, and follow IPM practices. Monitor fields weekly during the monsoon.",
+    "tags": ["pests", "ipm", "aphids"]
+  },
+  {
+    "title": "Soil and irrigation guidance",
+    "content": "North Gujarat soils vary from black cotton soil to sandy loam. Use mulching to conserve moisture and schedule irrigation around crop growth stages. Prioritize canal water for cotton and groundnut, and use drip for onion when available.",
+    "tags": ["soil", "irrigation", "mulching"]
+  }
+]

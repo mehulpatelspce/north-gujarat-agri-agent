@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/agri_agent/__init__.py
+src/agri_agent/agent.py
+src/agri_agent/data_loader.py
+src/agri_agent/main.py
+src/agri_agent/prompt_templates.py
+src/north_gujarat_agri_agent.egg-info/PKG-INFO
+src/north_gujarat_agri_agent.egg-info/SOURCES.txt
+src/north_gujarat_agri_agent.egg-info/dependency_links.txt
+src/north_gujarat_agri_agent.egg-info/entry_points.txt
+src/north_gujarat_agri_agent.egg-info/requires.txt
+src/north_gujarat_agri_agent.egg-info/top_level.txt
+tests/test_agent.py
